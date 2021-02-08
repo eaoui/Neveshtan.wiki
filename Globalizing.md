@@ -53,6 +53,6 @@ Here is a _incomplete_ list of **CSS properties** you need to checkout in `style
 * border-*
 * text-align
 
-It is recommended to test the result after each modification.
+You should test the result after each modification. [RTL Tester](https://wordpress.org/plugins/rtl-tester/) plugin is recommended for this purpose.
 
 Stage and commit the changes with message: `RTL changed`
