@@ -1,4 +1,4 @@
-This is the reference page for contributors who are willing to make changes to **font families** in the theme. To make other changes on fonts visit CSS page.
+This is the reference page for contributors who are willing to make changes to **font families**.
 
 # Contents
 * [Adding a new font](#adding-a-new-font)
@@ -12,7 +12,7 @@ This is the reference page for contributors who are willing to make changes to *
 
 # Adding a new font
 
-These are the steps you need to take for adding a new font to theme. You can also use this for replacing an existing font.
+These are the steps you need to take for adding a new font to theme.
 
 ## 1. Select a proper font
 What is a proper font? It is a font which is:
