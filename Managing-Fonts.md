@@ -53,7 +53,7 @@ Here is the path to fonts directory: `assets/fonts`
 
 ### 6. Edit Customizer.php file
 1. Go to `inc/customizer.php`
-2. Locate `// Fonts` section
+2. Locate `// Theme Fonts`
 3. Look for the related language/typeface in the comments (for example `// Latin`) if none of them was proper for the font, add a new one
 4. Add font's "[file name for normal](#4-control-the-name-for-each-of-8-files)" and "display name" under the proper language/typeface. The new line would be like: `'FontName' => 'Font Name',`
 
