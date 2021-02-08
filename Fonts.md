@@ -1,11 +1,14 @@
-This is the reference page for contributors who are willing to deal add fonts. Modification of codes
+This is the reference page for contributors who are willing to add a new font to theme. Modifying styles related to font will be added later.
 
 Contents:
-* [Font selection policy](#font-selection-policy)
-  * [Font style](#font-style)
-  * [File format](#file-format)
-  * [File name](#files-name)
 * [Adding a new font](#adding-a-new-font)
+  * [1. Select a proper web-font](#1-select-a-proper-web-font)
+  * [2. Choose 2 Styles](#2-choose-2-styles)
+  * [3. Prepare 4 file formats for each style](#3-prepare-4-file-formats-for-each-style)
+  * [4. Control the name for each 8 file](#4-control-the-name-for-each-8-file)
+  * [5. Copy the files to fonts directory](#5-copy-the-files-to-fonts-directory)
+  * [6. Edit Customizer.php file](#6-edit-customizerphp-file)
+  * [7. Stage and commit the change](#7-stage-and-commit-the-change)
 
 # Adding a new font
 
@@ -55,5 +58,5 @@ Here is the path to fonts directory: `assets/fonts`
 3. Look for the related language/typeface in the comments (for example `// Latin`) if none of them was proper for the font, add a new one
 4. Add font's "[file name for normal](#4-control-the-name-for-each-of-8-files)" and "display name" under the proper language/typeface. The new line would be like: `'FontName' => 'Font Name',`
 
-## 7. Stage the change and commit
+## 7. Stage and commit the change
 Commit message: `added new font: Font Name`
