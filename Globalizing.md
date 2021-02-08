@@ -39,7 +39,7 @@ Some languages' typeface is written from right to left. Therefor most of the ele
 
 `rtl.css` located in the theme's main directory is the file you are going to deal with.
 
-Here is a _incomplete_ list of **CSS properties** you need to checkout:
+Here is a _incomplete_ list of **CSS properties** you need to checkout in `style.css`:
 * direction
 * float
 * margin
