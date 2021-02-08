@@ -1,1 +1,1 @@
-Lets improve this wiki!
+Help us improve this wiki!
