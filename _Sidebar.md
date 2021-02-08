@@ -1,2 +1,2 @@
 # Wiki Contents
-[Fonts](https://github.com/ehsanrouhi/Neveshtan/wiki/fonts)
+* [Fonts](https://github.com/ehsanrouhi/Neveshtan/wiki/fonts)
