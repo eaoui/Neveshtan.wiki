@@ -5,7 +5,7 @@ This is the reference page for contributors who are willing to make changes to *
   * [1. Select a proper web-font](#1-select-a-proper-web-font)
   * [2. Choose 2 Styles](#2-choose-2-styles)
   * [3. Prepare 4 file formats for each style](#3-prepare-4-file-formats-for-each-style)
-  * [4. Control the name for each 8 file](#4-control-the-name-for-each-8-file)
+  * [4. Control name of the files](#4-control-name-of-the-files)
   * [5. Copy the files to fonts directory](#5-copy-the-files-to-fonts-directory)
   * [6. Edit Customizer.php file](#6-edit-customizerphp-file)
   * [7. Stage and commit the change](#7-stage-and-commit-the-change)
@@ -39,7 +39,7 @@ To support a wide rage of web browsers, all the file formats listed below must b
 
 In case the font pack was not containing any of these formats, use a proper generator. Be aware to choose fonts which their license includes "modification permission".
 
-## 4. Control the name for each 8 file
+## 4. Control name of the files
 You have 4 files for each weight. Make sure that all files are named in the following format:
 * for normal:`FontName`
 * for bold: `FontName-Bold`
