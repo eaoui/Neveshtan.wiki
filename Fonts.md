@@ -12,7 +12,7 @@ This is the reference page for contributors who are willing to add a new font to
 
 # Adding a new font
 
-These are the steps you need to take for adding a new font to theme.
+These are the steps you need to take for adding a new font to theme. You can also use this for replacing the existing font.
 
 ## 1. Select a proper web-font
 What is a proper web-font? It is a font which is:
