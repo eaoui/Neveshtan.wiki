@@ -1,6 +1,6 @@
 This is the reference page for contributors who are willing to add a new font to theme. Modifying styles related to font will be added later.
 
-Contents:
+# Contents
 * [Adding a new font](#adding-a-new-font)
   * [1. Select a proper web-font](#1-select-a-proper-web-font)
   * [2. Choose 2 Styles](#2-choose-2-styles)
