@@ -1,2 +1,4 @@
 # Navigation Menu
-* [Fonts](https://github.com/ehsanrouhi/Neveshtan/wiki/fonts)
+* [Home](https://github.com/ehsanrouhi/Neveshtan/wiki)
+* [Globalizing](https://github.com/ehsanrouhi/Neveshtan/wiki/Globalizing)
+* [Fonts](https://github.com/ehsanrouhi/Neveshtan/wiki/Fonts)
