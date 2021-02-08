@@ -2,13 +2,13 @@ One of our goals is to make Neveshtan available for as many language as possible
 
 This page is divided into two different topics related to globalization: localizing and developing for right-to-left languages
 
-# Contents
+## Contents
 * [Localizing](#localizing)
   * [Improving an existing translation](#improving-an-existing-translation)
   * [Adding a new translation](#adding-a-new-translation)
 * [Developing for RTL languages](#developing-for-rtl-languages)
 
-# Localizing
+## Localizing
 
 This section provides an instruction for making theme available for an specific language.
 
@@ -16,7 +16,7 @@ To begin, firstly you should be familiar with the targeted language and English 
 
 In the following, we assume you are using **Poedit** as your translation tool.
 
-## Adding a new translation
+### Adding a new translation
 1. Open Poedit.
 2. Open "Create New Translation".
 3. In the new window choose "PO Translation Files".
@@ -26,14 +26,14 @@ In the following, we assume you are using **Poedit** as your translation tool.
 8. Save it in `languages` directory.
 7. Stage and commit the changes with following message: `Translation added language_REGION`
 
-## Improving an existing translation
+### Improving an existing translation
 1. Go to `languages` directory. There you will see translation files listed in `.po` and `.mo` formats.
 2. Look for your desired translation filed named as `language_REGION.po` (for instance `fa_IR.po`). If it's not there, you can use [add a new translation](#add-a-new-translation).
 3. Open the file and enjoy translating...
 4. Save it.
 5. Stage and commit the changes with following message: `Translation changed language_REGION`
 
-# Developing for RTL languages
+## Developing for RTL languages
 
 Some languages' typeface is written from right to left. Therefor most of the elements inside the theme's style-sheet need to be directed to right-to-left format. WordPress has an appropriate method which lets theme-developers add a separate style-sheet to append necessary selectors and properties.
 
