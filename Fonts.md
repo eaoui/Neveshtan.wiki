@@ -58,4 +58,4 @@ Here is the path to fonts directory: `assets/fonts`
 4. Add font's "[file name for normal](#4-control-the-name-for-each-of-8-files)" and "display name" under the proper language/typeface. The new line would be like: `'FontName' => 'Font Name',`
 
 ## 7. Stage and commit the change
-Commit message: `added new font: Font Name`
+Commit message: `added font: Font Name`
