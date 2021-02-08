@@ -24,14 +24,14 @@ In the following, we assume you are using **Poedit** as your translation tool.
 5. In the new window choose the desired language from drop-down menu and hit "OK".
 6. enjoy translating...
 8. Save it in `languages` directory.
-7. Stage and commit the change with following message: `Translation added language_REGION`
+7. Stage and commit the changes with following message: `Translation added **language_REGION**`
 
 ## Improving an existing translation
 1. Go to `languages` directory. There you will see translation files listed in `.po` and `.mo` formats.
 2. Look for your desired translation filed named as `language_REGION.po` (for instance `fa_IR.po`). If it's not there, you can use [add a new translation](#add-a-new-translation).
 3. Open the file and enjoy translating...
 4. Save it.
-5. Stage and commit the change with following message: `Translation changed language_REGION`
+5. Stage and commit the changes with following message: `Translation changed **language_REGION**`
 
 # Developing style for RTL languages
 
@@ -53,4 +53,6 @@ Here is a _incomplete_ list of **CSS properties** you need to checkout:
 * border-*
 * text-align
 
-It is recommended to test the result after each modification to the RTL file.
+It is recommended to test the result after each modification.
+
+Stage and commit the changes with message: `RTL changed`
