@@ -1,4 +1,4 @@
-_**Contributor Level:** Intermediate_
+_**Difficulty Level:** Medium_
 
 This is the reference page for contributors who are willing to make changes to color scheme. Color scheme is dynamic colors of the theme which can be chosen by admin.
 
