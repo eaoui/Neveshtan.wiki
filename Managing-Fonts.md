@@ -1,3 +1,5 @@
+_**Difficulty Level:** Easy_
+
 This is the reference page for contributors who are willing to make changes to **font families**.
 
 ## Contents
