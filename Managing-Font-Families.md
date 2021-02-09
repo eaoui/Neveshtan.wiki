@@ -4,7 +4,7 @@
   * [2. select weights](#2-select-weights)
   * [3. Prepare file-formats](#3-prepare-file-formats)
   * [4. Control name of the files](#4-control-name-of-the-files)
-  * [5. Place the files in "fonts" directory](#5-place-the-files-in-fonts-directory)
+  * [5. Place the files inside "fonts" directory](#5-place-the-files-in-fonts-directory)
   * [6. Edit customizer.php](#6-edit-customizerphp)
   * [7. Stage and commit the change](#7-stage-and-commit-the-change)
 
@@ -47,7 +47,7 @@ We are using a solid name structure due to these reasons:
 * Font files are being dynamically attached to `@font-face` by PHP variables.
 * We are attempting to keep files as tidy as possible.
 
-### 5. Place the files "fonts" directory
+### 5. Place the files inside "fonts" directory
 Path to fonts directory: `assets/fonts`
 
 ### 6. Edit customizer.php
