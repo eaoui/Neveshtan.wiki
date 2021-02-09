@@ -1,60 +1,33 @@
-_**Difficulty Level:** Easy_
-
-One of our goals is to make Neveshtan available for as many language as possible. Thereby every commit about it will be welcomed.
-
-This page is divided into two different topics related to globalization: localizing and developing for right-to-left languages
-
 ## Contents
 * [Localizing](#localizing)
   * [Improving an existing translation](#improving-an-existing-translation)
   * [Adding a new translation](#adding-a-new-translation)
-* [Developing for RTL languages](#developing-for-rtl-languages)
+* [Developing RTL style](#developing-rtl-style)
 
 ## Localizing
 
-This section provides an instruction for making theme available for an specific language.
-
-To begin, firstly you should be familiar with the targeted language and English which is the source language. (Alternatively, you can use another existing translation as your source; but make sure to use translation files containing valid and accurate translations). Secondly you should translate some terms considering their usage inside the theme.
-
-In the following, we assume you are using **Poedit** as your translation tool.
+This section provides a beginner-friendly manual for making Neveshtan available for an specific language by translating it's displayed texts. In the following, we assume you are using **Poedit** as your translation tool.
 
 ### Adding a new translation
 1. Open Poedit.
-2. Open "Create New Translation".
-3. In the new window choose "PO Translation Files".
-4. Then Go to `languages` inside the theme directory and choose one of translations listed.
-5. In the new window choose the desired language from drop-down menu and hit "OK".
-6. enjoy translating...
-8. Save it in `languages` directory.
-7. Stage and commit the changes with following message: `Translation added language_REGION`
+2. Hit "Create New Translation".
+3. In the new window choose "PO Translation Files", then locate `languages` inside the theme's directory and choose any of translations listed.
+4. In the new window choose the desired language from drop-down menu and hit "OK".
+5. enjoy translating ...
+6. Save it in the `languages` directory.
+7. Stage and commit the changes with the following message: `Translation added`
 
 ### Improving an existing translation
-1. Go to `languages` directory. There you will see translation files listed in `.po` and `.mo` formats.
-2. Look for your desired translation filed named as `language_REGION.po` (for instance `fa_IR.po`). If it's not there, you can use [add a new translation](#add-a-new-translation).
-3. Open the file and enjoy translating...
+1. Go to `languages` directory. There you will see the translation files.
+2. Look for your desired translation's PO file with the following name format: `language_REGION.po` _not found? you can [add a new translation](#add-a-new-translation)._
+3. Open the file and enjoy translating ...
 4. Save it.
-5. Stage and commit the changes with following message: `Translation changed language_REGION`
+5. Stage and commit the changes with the following message: `Translation modified`
 
-## Developing for RTL languages
+## Developing RTL style
 
-Some languages' typeface is written from right to left. Therefor most of the elements inside the theme's style-sheet need to be directed to right-to-left format. WordPress has an appropriate method which lets theme-developers add a separate style-sheet to append necessary selectors and properties.
+**What is it?** Some languages' typeface is written from right to left. Therefor most of the elements inside the theme's style-sheet need to be directed to right-to-left layout. WordPress has an appropriate method which lets theme-developers add a separate style-sheet to append only necessary selectors and properties.
 
-`rtl.css` located in the theme's main directory is the file you are going to deal with.
+`rtl.css` located in the theme's main directory is the file needs to be modified. It's recommended to check the result after each modification. [RTL Tester](https://wordpress.org/plugins/rtl-tester/) plugin is recommended for this purpose.
 
-Here is a _incomplete_ list of **CSS properties** you need to checkout in `style.css`:
-* direction
-* float
-* margin
-* padding
-* margin-*
-* padding-*
-* right
-* left
-* transform
-* border
-* border-*
-* text-align
-
-You should test the result after each modification. [RTL Tester](https://wordpress.org/plugins/rtl-tester/) plugin is recommended for this purpose.
-
-Stage and commit the changes with message: `RTL changed`
+commit message: `RTL modified`
