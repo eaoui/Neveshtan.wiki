@@ -1,3 +1,5 @@
+_**Difficulty Level:** Easy_
+
 One of our goals is to make Neveshtan available for as many language as possible. Thereby every commit about it will be welcomed.
 
 This page is divided into two different topics related to globalization: localizing and developing for right-to-left languages
