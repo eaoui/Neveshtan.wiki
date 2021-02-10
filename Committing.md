@@ -43,6 +43,7 @@ Each line of a commit message should come with the following structure:
 | `change` | replaced with a new one |
 | `fix` | resolved error or deficiency |
 | `rename` | changed file's name |
+| `comment` | provided some comment |
 ### Examples
 ```
 RTL modify
