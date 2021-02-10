@@ -26,4 +26,4 @@ We need to set a limitation for maximum number of colors used in color scheme. (
 ## Related codes
 There are two blocks of code for managing the color scheme. One is for colors and the other is for sub-colors. At the beginning of both blocks you can see the comment: `// Color Scheme`
 
-commit message: `Color added`
+Start commit message: `Color Scheme add`
