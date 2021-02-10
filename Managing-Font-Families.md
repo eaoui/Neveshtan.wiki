@@ -57,4 +57,4 @@ Path to fonts directory: `assets/fonts`
 4. Append a new line under the typeface defining font's "file" and "display" name. The new line should be like: `'FontName' => 'Font Name',`
 
 ### 7. Stage and commit the change
-Commit message: `Font added`
+Start commit message with: `Font Family add`
