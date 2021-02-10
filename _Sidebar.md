@@ -1,5 +1,5 @@
 # Navigation Menu
-* [Home](https://github.com/ehsanrouhi/Neveshtan/wiki)
-  * [Managing Fonts](https://github.com/ehsanrouhi/Neveshtan/wiki/Managing-Fonts)
-  * [Managing Color Scheme](https://github.com/ehsanrouhi/Neveshtan/wiki/Managing-Color-Scheme)
-  * [Globalizing](https://github.com/ehsanrouhi/Neveshtan/wiki/Globalizing)
+* [Home](https://github.com/eaoui/Neveshtan/wiki)
+  * [Managing Fonts](https://github.com/eaoui/Neveshtan/wiki/Managing-Fonts)
+  * [Managing Color Scheme](https://github.com/eaoui/Neveshtan/wiki/Managing-Color-Scheme)
+  * [Globalizing](https://github.com/eaoui/Neveshtan/wiki/Globalizing)
