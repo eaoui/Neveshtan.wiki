@@ -38,4 +38,4 @@ While dealing with strings, following these rules is vital to keep the theme tra
 
 `rtl.css` located in the theme's main directory is the file needs to be modified. It's recommended to check the result after each modification. [RTL Tester](https://wordpress.org/plugins/rtl-tester/) plugin is recommended for this purpose.
 
-Start commit message with: `RTL modify`
+Start commit messages with: `RTL modify`
