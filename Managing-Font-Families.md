@@ -9,7 +9,7 @@
   * [7. Stage and commit the change](#7-stage-and-commit-the-change)
 * [Changing the default font-family](#changing-the-default-font-family)
 
-## Adding a new font
+## Adding a new font-family
 
 These are the steps you need to take for adding a new font to the theme
 
