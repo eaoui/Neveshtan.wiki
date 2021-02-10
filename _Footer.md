@@ -1,1 +1,1 @@
-Help us improve this wiki!
+Anything?! [Let's discuss about it](https://github.com/eaoui/Neveshtan/discussions)
