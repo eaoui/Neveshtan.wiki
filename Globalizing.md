@@ -2,11 +2,12 @@
 * [Localizing](#localizing)
   * [Improving an existing translation](#improving-an-existing-translation)
   * [Adding a new translation](#adding-a-new-translation)
+* [Maintaining translatability](#maintaining-translatability)
 * [Developing RTL style](#developing-rtl-style)
 
 ## Localizing
 
-This section provides a beginner-friendly manual for making Neveshtan available for an specific language by translating it's displayed texts. In the following, we assume you are using **Poedit** as your translation tool.
+This section provides a beginner-friendly manual for string (displayed text) translators. In the following, we assume you are using **Poedit** as your translation tool.
 
 ### Adding a new translation
 1. Open Poedit.
@@ -15,14 +16,21 @@ This section provides a beginner-friendly manual for making Neveshtan available 
 4. In the new window choose the desired language from drop-down menu and hit "OK".
 5. enjoy translating ...
 6. Save it in the `languages` directory.
-7. Stage and commit the changes with the following message: `Translation added`
+7. Stage and commit the changes with a message staring with: `Translation add`
 
 ### Improving an existing translation
 1. Go to `languages` directory. There you will see the translation files.
 2. Look for your desired translation's PO file with the following name format: `language_REGION.po` _not found? you can [add a new translation](#add-a-new-translation)._
 3. Open the file and enjoy translating ...
 4. Save it.
-5. Stage and commit the changes with the following message: `Translation modified`
+5. Stage and commit the changes with a message staring with: `Translation modify`
+
+## Maintaining translatability
+
+While dealing with strings, following these rules is vital to keep the theme translatable:
+
+* Use `__('Some string', 'neveshtan')` instead of `'Some string'`
+* Use `_e('Some string', 'neveshtan')` instead of `echo 'Some string'`
 
 ## Developing RTL style
 
@@ -30,4 +38,4 @@ This section provides a beginner-friendly manual for making Neveshtan available 
 
 `rtl.css` located in the theme's main directory is the file needs to be modified. It's recommended to check the result after each modification. [RTL Tester](https://wordpress.org/plugins/rtl-tester/) plugin is recommended for this purpose.
 
-commit message: `RTL modified`
+Start commit message with: `RTL modify`
