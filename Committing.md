@@ -41,7 +41,7 @@ Each line of a commit message should come with the following structure:
 | `remove` | removed |
 | `modify` | changed some part |
 | `change` | replaced with a new one |
-| `fix` | resolved error or deficiency |
+| `fix` | resolved issue/error/deficiency |
 | `rename` | changed file's name |
 | `comment` | provided some comment |
 ### Examples
