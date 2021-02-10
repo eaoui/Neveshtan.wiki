@@ -7,6 +7,7 @@
   * [5. Place the files inside "fonts" directory](#5-place-the-files-in-fonts-directory)
   * [6. Edit customizer.php](#6-edit-customizerphp)
   * [7. Stage and commit the change](#7-stage-and-commit-the-change)
+* [Changing the default font-family](#changing-the-default-font-family)
 
 ## Adding a new font
 
@@ -58,3 +59,8 @@ Path to fonts directory: `assets/fonts`
 
 ### 7. Stage and commit the change
 Start commit message with: `FontFamily add`
+
+## Changing the default font-family
+The default font-family should be the most standard, readable, popular, well-suited one among the font-families. Do not change it unless you are sure there is a better alternative for it.
+
+Start commit message with: `DefaultFontFamily change`
