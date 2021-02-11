@@ -38,7 +38,8 @@ Each line of a commit message should come with the following structure:
 | Action | Meaning |
 | --- | --- |
 | `add` | added |
-| `remove` | removed |
+| `remove` | removed (portion) |
+| `delete` | deleted (file) |
 | `modify` | changed some part |
 | `change` | replaced with a new one |
 | `fix` | resolved issue/error/deficiency |
@@ -50,7 +51,7 @@ RTL modify
 Translation add - fa_IR
 ```
 ```
-FontFamily ColorScheme add - Titillium Web and Cyan
+FontFamily ColorScheme remove - Titillium Web and Cyan
 ```
 ```
 style.css fix - Added browser support for transition properties
