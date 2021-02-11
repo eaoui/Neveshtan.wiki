@@ -16,7 +16,7 @@ Each line of a commit message should come with the following structure:
 
 `Object action - Description`
 
-* `Object` = Name of the file/section/blockfield the commit is about (in **PascalCase** case-format)
+* `Object` = Name of the file/portion the commit is about (in **PascalCase** case-format)
 * `action` = Type of the action which has been done done on the `Object` (as **imperative** verb in **lowercase** case-format)
 * `Detail` = Any other necessary information _(Optional)_
 
