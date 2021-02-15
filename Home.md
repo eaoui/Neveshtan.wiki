@@ -2,4 +2,6 @@ Hi there!
 
 This wiki is exclusively created for [Neveshtan](https://github.com/eaoui/Neveshtan) contributors.
 
-**[Get Started](https://github.com/eaoui/Neveshtan/wiki/Getting-started)** or navigate your desired topic from **Pages** in sidebar.
+
+### [[Get Started](https://github.com/eaoui/Neveshtan/wiki/Getting-Started)]
+or navigate your desired topic from **Pages** in sidebar.
