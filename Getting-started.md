@@ -3,18 +3,17 @@
 * [Cloning the repository](#cloning-the-repository)
 * [Writing commit message](#writing-commit-message)
 
-
 ## Preparing environment
 To run Neveshtan theme, you should have a [WordPress](https://wordpress.org/) site in your local host. To install local host you need:
 * a HTTP server: Apache, lighttpd, nginx
 * an RDBMS (Relational Database Management System): MariaDB, MySQL
 * PHP
 
-The easiest solution is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org).
+The easiest solution to implement local host is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org).
 
 ## Cloning the repository
 1. Go to `wp-content/themes/` in your WordPress site directory.
-2. Create a new directory and name it: `Nevehstan`
+2. Create a new directory and name it: `Neveshtan`
 3. [Clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) Neveshtan repository into the created directory
 
 ## Writing commit message
@@ -29,10 +28,10 @@ Here is a list of common actions with their meanings and examples:
 | `Remove` | `Remove unnecessary comments`
 | `Delete` | `Delete tag.php file`
 | `Modify` | `modify fa_IR.po`
-| `Change` | `Change search-box position in rtl`
+| `Change` | `Change search-box position in rtl.css`
 | `Replace` | `Replace screenshot.png`
-| `Fix` | `Fix comment's reply link not working`
+| `Fix` | `Fix "comment's reply link not working"`
 | `Rename` | `Rename inc/comments.php to comments-format.php`
 | `Move` | `Move get_primary_category function to primary-category.php`
 
-Some actions like `Update` or `Clean` which carry multiple or less-relevant meanings are not recommended to use, unless there is no better alternative.
+Some actions which carry multiple meanings (for instance `Update`) are not recommended to use, unless there is no better alternative.
