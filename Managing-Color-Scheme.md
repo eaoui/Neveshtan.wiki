@@ -25,5 +25,3 @@ We need to set a limitation for maximum number of colors used in color scheme. (
 
 ## Related codes
 There are two blocks of code for managing the color scheme. Colors are located in `inc/customizer.php` and sub-colors are in `header.php` both beginning with the following comment: `// Color Scheme`
-
-Start commit messages with: `ColorScheme`
