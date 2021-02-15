@@ -1,11 +1,11 @@
 ## Contents
 * [Preparing environment](#preparing-environment)
-* [Cloning the repository](#cloning-repository)
+* [Cloning the repository](#cloning-the-repository)
 * [Writing commit message](#writing-commit-message)
 
 
 ## Preparing environment
-You should have a [WordPress](https://wordpress.org/) site in your local host. To install local host you need:
+To run Neveshtan theme, you should have a [WordPress](https://wordpress.org/) site in your local host. To install local host you need:
 * a HTTP server: Apache, lighttpd, nginx
 * an RDBMS (Relational Database Management System): MariaDB, MySQL
 * PHP
