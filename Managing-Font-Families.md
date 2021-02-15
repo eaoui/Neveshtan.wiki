@@ -4,7 +4,7 @@
   * [2. select weights](#2-select-weights)
   * [3. Prepare file-formats](#3-prepare-file-formats)
   * [4. Control name of the files](#4-control-name-of-the-files)
-  * [5. Place the files inside "fonts" directory](#5-place-the-files-in-fonts-directory)
+  * [5. Place the files](#5-place-the-files)
   * [6. Edit customizer.php](#6-edit-customizerphp)
   * [7. Stage and commit the change](#7-stage-and-commit-the-change)
 * [Changing the default font-family](#changing-the-default-font-family)
@@ -48,8 +48,10 @@ We are using a solid name structure due to these reasons:
 * Font files are being dynamically attached to `@font-face` by PHP variables.
 * We are attempting to keep files as tidy as possible.
 
-### 5. Place the files inside "fonts" directory
-Path to fonts directory: `assets/fonts`
+### 5. Place the files
+1. Locate fonts directory: `assets/fonts`
+2. Then create a new directory named as: `FontName`
+3. Place the font-files inside that directory.
 
 ### 6. Edit customizer.php
 1. Go to `inc/customizer.php`
@@ -57,10 +59,5 @@ Path to fonts directory: `assets/fonts`
 3. Look for the related typeface in the comments; or add a new comment, in case none of them was related.
 4. Append a new line under the typeface defining font's "file" and "display" name. The new line should be like: `'FontName' => 'Font Name',`
 
-### 7. Stage and commit the change
-Start commit message with: `FontFamily add`
-
 ## Changing the default font-family
 The default font-family should be the most standard, readable, popular, well-suited one among the font-families. Do not change it unless you are sure there is a better alternative for it.
-
-Start commit message with: `DefaultFontFamily change`
