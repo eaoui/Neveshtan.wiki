@@ -12,9 +12,7 @@ To run Neveshtan theme, you should have a [WordPress](https://wordpress.org/) si
 The easiest solution to implement local host is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org).
 
 ## Cloning the repository
-1. Go to `wp-content/themes/` in your WordPress site directory.
-2. Create a new directory and name it: `Neveshtan`
-3. [Clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) Neveshtan repository into the created directory
+Go to `wp-content/themes/` in your WordPress site directory and [Clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) Neveshtan repository into it.
 
 ## Writing commit message
 
