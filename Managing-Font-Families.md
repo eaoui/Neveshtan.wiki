@@ -57,7 +57,10 @@ We are using a solid name structure due to these reasons:
 1. Go to `inc/customizer.php`
 2. Locate the comment `// Font Families`
 3. Look for the related typeface in the comments; or add a new comment, in case none of them was related.
-4. Append a new line under the typeface defining font's "file" and "display" name. The new line should be like: `'FontName' => 'Font Name',`
+4. Append a new line under the typeface defining font's "file" and "display" name. The new line should be like:
+```php
+'FontName' => 'Font Name',
+```
 
 ## Changing the default font-family
 The default font-family should be the most standard, readable, popular, well-suited one among the font-families. Do not change it unless you are sure there is a better alternative for it.
