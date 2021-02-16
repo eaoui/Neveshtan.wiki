@@ -8,7 +8,6 @@ In this topic, **Color scheme** means a set of dynamic colors which can be selec
 * [Related codes](#related-codes)
 
 ## Color selection policy
-In this section you will learn about limitation.
 
 ### Sub-colors
 Every color in the color scheme is made of three colors:
