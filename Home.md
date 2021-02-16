@@ -4,4 +4,4 @@ This wiki is exclusively created for [Neveshtan](https://github.com/eaoui/Nevesh
 
 
 ### [[Get Started](https://github.com/eaoui/Neveshtan/wiki/Getting-Started)]
-or navigate your desired topic from **Pages** in sidebar.
+or navigate your desired topic from **Pages** in the sidebar.
