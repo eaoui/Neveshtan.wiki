@@ -13,7 +13,8 @@ To have scalable, yet lightweight icons, we are limiting graphic type to **SVG**
 
 Here is an example from [Material design icons resource](https://material.io/resources/icons/?style=baseline)
 ```html
-<svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="24" viewBox="0 0 24 24" width="24">
+<svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24"
+height="24" viewBox="0 0 24 24" width="24">
     <g>
         <rect fill="none" height="24" width="24"/>
     </g>
