@@ -23,4 +23,4 @@ We need to set a limitation for maximum number of colors used in color scheme. (
 **Blue grey** is the default color of Neveshtan. As much as possible it should remain untouched since it has become an inseparable part of the theme's identity.
 
 ## Related codes
-There are two blocks of code for managing the color scheme. Colors are located in `inc/customizer.php` and sub-colors are in `header.php` both beginning with the following comment: `// Color Scheme`
+There are two blocks of code for managing the color scheme. Colors are located in `/inc/customizer.php` and sub-colors are in `header.php` both beginning with the following comment: `// Color Scheme`
