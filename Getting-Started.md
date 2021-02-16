@@ -30,7 +30,7 @@ There are 4 directories (Folders) in the main directories (`Neveshtan`). You sho
 
 Each line of a commit message starts with an **imperative** verb. (Consider it as a task you have done in the current commit)
 
-Here is a list of common actions with their meanings and examples:
+Here is a list of common actions and their examples:
 
 | Action | Example |
 | --- | --- |
