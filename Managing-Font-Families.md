@@ -54,7 +54,7 @@ We are using a solid name structure due to these reasons:
 3. Place the font-files inside that directory.
 
 ### 6. Edit customizer.php
-1. Go to `inc/customizer.php`
+1. Go to `/inc/customizer.php`
 2. Locate the comment `// Font Families`
 3. Look for the related typeface in the comments; or add a new comment, in case none of them was related.
 4. Append a new line under the typeface defining font's "file" and "display" name. The new line should be like:
