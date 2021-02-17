@@ -5,12 +5,12 @@
 * [Writing commit message](#writing-commit-message)
 
 ## Preparing environment
-To run Neveshtan theme, you should have a [WordPress](https://wordpress.org/) site in your local host. To install local host you need:
-* a HTTP server: Apache, lighttpd, nginx
-* an RDBMS (Relational Database Management System): MariaDB, MySQL
-* PHP
+To run Neveshtan theme, you should have a [WordPress](https://wordpress.org/) site in your local-host. To install local-host you need:
+* an HTTP server: _Apache, lighttpd, nginx_
+* a **R**elational **D**ata**B**ase **M**anagement **S**ystem: _MariaDB, MySQL_
+* _PHP_
 
-The easiest solution to implement local host is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org).
+The easiest solution to implement local-host is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org), [MAMP](https://www.mamp.info/en/downloads/), [LAMP](https://bitnami.com/stack/lamp/installer), [WAMP](https://www.wampserver.com/en/).
 
 ## Cloning the repository
 [Clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) Neveshtan repository into `wp-content/themes/` in your WordPress site directory.
