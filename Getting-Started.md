@@ -1,14 +1,15 @@
 ## Contents
 * [Preparing environment](#preparing-environment)
 * [Cloning the repository](#cloning-the-repository)
-* [Getting familiar with the directories](#getting_familiar_with_the_directories)
+* [Getting familiar with the directories](#getting-familiar-with-the-directories)
+* [Developing](#developing)
 * [Writing commit message](#writing-commit-message)
 
 ## Preparing environment
 To run Neveshtan theme, you should have a [WordPress](https://wordpress.org/) site in your local-host. To install local-host you need:
-* an HTTP server: _Apache, lighttpd, nginx_
-* a **R**elational **D**ata**B**ase **M**anagement **S**ystem: _MariaDB, MySQL_
-* _PHP_
+* _an HTTP server:_ Apache, lighttpd, nginx
+* _a **R**elational **D**ata**B**ase **M**anagement **S**ystem:_ MariaDB, MySQL
+* PHP
 
 The easiest solution to implement local-host is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org), [MAMP](https://www.mamp.info/en/downloads/), [LAMP](https://bitnami.com/stack/lamp/installer), [WAMP](https://www.wampserver.com/en/).
 
@@ -25,6 +26,13 @@ There are 4 directories (Folders) in the main directories (`Neveshtan`). You sho
 | `/inc` | Files which are attached to PHP code using `include()` or `include_once()` functions |
 | `/languages` | Translation files |
 | `/template-parts` | Files which are attached to PHP code using `get_template_part()` function |
+
+## Developing
+Here are some notes for developers:
+* We are using **4 space-indentation** for all languages to make it compatible with "WordPress Theme Editor".
+* Avoid using third-party dependencies which carry some unnecessary weight. (For instance jQuery)
+* Avoid unnecessary comments by choosing descriptive names for variables, function, classes, ...
+* As much as possible, try to make things easier for other contributors.
 
 ## Writing commit message
 
