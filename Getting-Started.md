@@ -18,11 +18,11 @@ The easiest solution to implement local-host is using an all-in-one, ready-to-go
 
 ## Getting familiar with the directories
 
-There are 4 directories (Folders) in the main directories (`Neveshtan`). You should know the type of content each directory contains.
+There are 4 folders in the main directories (`Neveshtan`). You should know the type of content each directory contains.
 
 | Directory | Content |
 | --- | --- |
-| `/assets` | Every attachment related to front-end including font-families, js, css, images |
+| `/assets` | Every attachment related to front-end, including font-families, js, css, images |
 | `/inc` | Files which are attached to PHP code using `include()` or `include_once()` functions |
 | `/languages` | Translation files |
 | `/template-parts` | Files which are attached to PHP code using `get_template_part()` function |
