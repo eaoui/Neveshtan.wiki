@@ -1,5 +1,3 @@
-Hi there!
-
 This wiki is exclusively created for [Neveshtan](https://github.com/eaoui/Neveshtan) contributors.
 
 
