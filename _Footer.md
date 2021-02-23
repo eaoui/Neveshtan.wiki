@@ -1,1 +1,1 @@
-Anything?! [Let's discuss about it](https://github.com/eaoui/Neveshtan/discussions)
+Anything?! [Let's discuss](https://github.com/eaoui/Neveshtan/discussions)
