@@ -1,6 +1,6 @@
-Making a pull request is the way you can contribute.
+Creating a pull request is the only way you can make changes to Neveshtan.
 
-The following are the steps you must take to make change on Neveshtan:
+The following steps will lead you to create a successful pull request:
 1. Sign into your GitHub account.
 2. Hit "Fork" button in the upper right corner of the repository. This will create a copy of Neveshtan in your account.
 3. [Clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) your fork into `wp-content/themes/` in your WordPress site directory.
