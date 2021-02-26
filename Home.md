@@ -1,9 +1,15 @@
 This wiki is created for [Neveshtan](https://github.com/eaoui/Neveshtan) contributors.
 
-Navigate through **Pages** to find your desired topics.
-
-### Answer to some questions
+### Basic questions
 * [How can I make changes (contribute)?](https://github.com/eaoui/Neveshtan/wiki/Creating-Pull-Request)
-* [How to run and display the theme on my local machine?](https://github.com/eaoui/Neveshtan/wiki/Executing-Locally)
+* [How to run and display Neveshtan on my local machine?](https://github.com/eaoui/Neveshtan/wiki/Executing-Locally)
 * [How to write a proper commit message?](https://github.com/eaoui/Neveshtan/wiki/Writing-Commit-Messages)
 * [What is the directory (folder) "X" for?](https://github.com/eaoui/Neveshtan/wiki/Understanding-The-Directories)
+
+### Contribution fields
+* [Globalizing](https://github.com/eaoui/Neveshtan/wiki/Globalizing)
+* [Testing](https://github.com/eaoui/Neveshtan/wiki/Testing)
+* [Managing Font Families](https://github.com/eaoui/Neveshtan/wiki/Managing-Font-Families)
+* [Managing Color Scheme](https://github.com/eaoui/Neveshtan/wiki/Managing-Color-Scheme)
+* [Managing Icons](https://github.com/eaoui/Neveshtan/wiki/Managing-Icons)
+* [Developing](https://github.com/eaoui/Neveshtan/wiki/Developing)
