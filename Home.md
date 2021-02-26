@@ -1,6 +1,6 @@
 This wiki is created for [Neveshtan](https://github.com/eaoui/Neveshtan) contributors.
 
-Navigate through **Pages** to find desired topics.
+Navigate through **Pages** to find your desired topics.
 
 #### FAQ
 * [How to run and display the theme on my local machine?](https://github.com/eaoui/Neveshtan/wiki/Executing-Locally)
