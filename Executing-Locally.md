@@ -3,4 +3,6 @@ To run and display Neveshtan theme, you should have a [WordPress](https://wordpr
 * _a **R**elational **D**ata**B**ase **M**anagement **S**ystem:_ MariaDB, MySQL
 * PHP
 
-The easiest solution to implement local-host is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org), [MAMP](https://www.mamp.info/en/downloads/), [LAMP](https://bitnami.com/stack/lamp/installer), [WAMP](https://www.wampserver.com/en/).
+You can find instructions on the web based, on your operating system.
+
+The easiest solution is using an all-in-one, ready-to-go package like [XAMPP](https://www.apachefriends.org), [MAMP](https://www.mamp.info/en/downloads/), [LAMP](https://bitnami.com/stack/lamp/installer), [WAMP](https://www.wampserver.com/en/).
