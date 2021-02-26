@@ -1,5 +1,7 @@
 This wiki is created for [Neveshtan](https://github.com/eaoui/Neveshtan) contributors.
 
+## Navigation
+
 ### Basic questions
 * [How can I make changes (contribute)?](https://github.com/eaoui/Neveshtan/wiki/Creating-Pull-Request)
 * [How to run and display Neveshtan on my local machine?](https://github.com/eaoui/Neveshtan/wiki/Executing-Locally)
