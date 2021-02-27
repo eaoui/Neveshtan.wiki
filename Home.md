@@ -17,7 +17,5 @@ This wiki is created for [Neveshtan](https://github.com/eaoui/Neveshtan) contrib
 * [Developing](https://github.com/eaoui/Neveshtan/wiki/Developing)
 
 ## Quick tips
-* Branching is based on [Vincent Driessen's branching model](https://nvie.com/posts/a-successful-git-branching-model/).
-* Indentation is 4 spaces for all languages.
 * It's recommended to clone the repository into a local WordPress site.
 * Start commit and pull request messages with an imperative verb. [Learn more](https://github.com/eaoui/Neveshtan/wiki/Writing-Commit-Messages)
