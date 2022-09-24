@@ -7,7 +7,7 @@ Here is a list of common actions and their examples:
 | `Add` | `Add icons to user-panel in hamburger menu`
 | `Remove` | `Remove unnecessary comments`
 | `Delete` | `Delete tag.php file`
-| `Modify` | `modify fa_IR.po`
+| `Modify` | `Modify fa_IR.po`
 | `Change` | `Change search-box position in rtl.css`
 | `Replace` | `Replace screenshot.png`
 | `Fix` | `Fix "comment's reply link not working"`
